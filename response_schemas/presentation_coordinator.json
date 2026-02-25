@@ -1,0 +1,37 @@
+{
+  "agent_name": "Presentation Coordinator",
+  "agent_id": "699f04a60c0f287fcdb2dd39",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_manager": true,
+  "managed_agents": ["699f04914411dca7c441c4d3", "699f04915ebc8ce509781fce", "699f04914411dca7c441c4d7"],
+  "response_schema": {
+    "presentation_title": "string",
+    "style_preset": "string",
+    "total_slides": "number",
+    "global_theme": {
+      "primary_color": "string",
+      "accent_color": "string",
+      "font_style": "string",
+      "overall_feel": "string"
+    },
+    "slides": [
+      {
+        "slide_number": "number",
+        "title": "string",
+        "section_name": "string",
+        "slide_type": "string",
+        "layout_type": "string",
+        "key_message": "string",
+        "bullet_points": ["string"],
+        "speaker_notes": "string",
+        "callout_text": "string",
+        "icon_suggestions": ["string"],
+        "color_emphasis": "string",
+        "visual_hierarchy": "string",
+        "background_suggestion": "string"
+      }
+    ]
+  }
+}

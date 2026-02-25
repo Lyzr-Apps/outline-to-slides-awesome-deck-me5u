@@ -1,0 +1,22 @@
+{
+  "agent_name": "Outline Architect Agent",
+  "agent_id": "699f04914411dca7c441c4d3",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_manager": false,
+  "response_schema": {
+    "presentation_title": "string",
+    "total_slides": "number",
+    "style_preset": "string",
+    "slides": [
+      {
+        "slide_number": "number",
+        "title": "string",
+        "section_name": "string",
+        "slide_type": "string",
+        "key_points": ["string"]
+      }
+    ]
+  }
+}

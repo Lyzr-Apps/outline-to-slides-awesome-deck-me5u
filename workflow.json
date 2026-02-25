@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Presentation Coordinator",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "outline_agent",
+      "type": "Agent",
+      "label": "Outline Architect Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "content_agent",
+      "type": "Agent",
+      "label": "Content Writer Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "design_agent",
+      "type": "Agent",
+      "label": "Design Director Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Presentation Blueprint",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "outline_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "content_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "design_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "output_node"
+    }
+  ]
+}

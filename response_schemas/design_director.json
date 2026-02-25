@@ -1,0 +1,27 @@
+{
+  "agent_name": "Design Director Agent",
+  "agent_id": "699f04914411dca7c441c4d7",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_manager": false,
+  "response_schema": {
+    "style_preset": "string",
+    "global_theme": {
+      "primary_color": "string",
+      "accent_color": "string",
+      "font_style": "string",
+      "overall_feel": "string"
+    },
+    "slides": [
+      {
+        "slide_number": "number",
+        "layout_type": "string",
+        "icon_suggestions": ["string"],
+        "color_emphasis": "string",
+        "visual_hierarchy": "string",
+        "background_suggestion": "string"
+      }
+    ]
+  }
+}

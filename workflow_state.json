@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "presentation_coordinator": {
+      "agent_id": "699f04a60c0f287fcdb2dd39",
+      "type": "manager"
+    },
+    "outline_architect": {
+      "agent_id": "699f04914411dca7c441c4d3",
+      "type": "sub-agent"
+    },
+    "content_writer": {
+      "agent_id": "699f04915ebc8ce509781fce",
+      "type": "sub-agent"
+    },
+    "design_director": {
+      "agent_id": "699f04914411dca7c441c4d7",
+      "type": "sub-agent"
+    }
+  }
+}

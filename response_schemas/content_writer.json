@@ -1,0 +1,21 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "699f04915ebc8ce509781fce",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_manager": false,
+  "response_schema": {
+    "presentation_title": "string",
+    "slides": [
+      {
+        "slide_number": "number",
+        "title": "string",
+        "key_message": "string",
+        "bullet_points": ["string"],
+        "speaker_notes": "string",
+        "callout_text": "string"
+      }
+    ]
+  }
+}
